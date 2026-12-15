@@ -1,0 +1,8 @@
+node --env-file=.env index.js
+curl.exe --% -i -X POST http://localhost:3000/posts -H "Content-Type: application/json" -d "{""title"":""A Small Reminder to Take a Break"",""content"":""A short walk and a glass of water can help me refocus.""}"
+curl.exe -i http://localhost:3000/posts
+curl.exe -i http://localhost:3000/posts/6b180149f4746bfaae2f6acb
+curl.exe --% -i -X PUT http://localhost:3000/posts/6b180149f4746bfaae2f6acb -H "Content-Type: application/json" -d "{""title"":""A Quick Reset for a Better Day""}"
+curl.exe --% -i -X POST http://localhost:3000/posts/6b180149f4746bfaae2f6acb/comments -H "Content-Type: application/json" -d "{""author"":""Seif Emad"",""text"":""Taking a short break helps me return with a clearer mind.""}"
+curl.exe -i http://localhost:3000/posts/6b180149f4746bfaae2f6acb/comments
+curl.exe -i -X DELETE http://localhost:3000/posts/6b180149f4746bfaae2f6acb
